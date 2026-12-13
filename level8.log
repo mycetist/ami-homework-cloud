@@ -1,0 +1,91 @@
+[1m[7m%[27m[1m[0m                                                                                                                                                   [0m[27m[24m[Jme@mac hw_4 % [K[?2004hffor i in {1..10} ; [7mdo curl -s http://89.169.152.216/; echo; done[27m[45D[27md[27mo[27m [27mc[27mu[27mr[27ml[27m [27m-[27ms[27m [27mh[27mt[27mt[27mp[27m:[27m/[27m/[27m8[27m9[27m.[27m1[27m6[27m9[27m.[27m1[27m5[27m2[27m.[27m2[27m1[27m6[27m/[27m;[27m [27me[27mc[27mh[27mo[27m;[27m [27md[27mo[27mn[27m         [?2004l
+[0m[27m[24m[Jfor> [K[?2004h[?2004l
+[1m[7m%[27m[1m[0m                                                                                                                                                   [0m[27m[24m[Jme@mac hw_4 % [K[?2004hfor i in {1..10}; do curl -s http://89.169.152.216/; echo; done[?2004l
+{"message": "Hello from vm-1", "hostname": "vm-1"}
+{"message": "Hello from vm-2", "hostname": "vm-2"}
+{"message": "Hello from vm-1", "hostname": "vm-1"}
+{"message": "Hello from vm-2", "hostname": "vm-2"}
+{"message": "Hello from vm-2", "hostname": "vm-2"}
+^C[1m[7m%[27m[1m[0m                                                                                                                                                   [0m[27m[24m[Jme@mac hw_4 % [K[?2004h[7mssh -J hw4user@89.169.156.45 hw4user@10.20.0.7 sudo systemctl stop web[27m[70D[27ms[27ms[27mh[27m [27m-[27mJ[27m [27mh[27mw[27m4[27mu[27ms[27me[27mr[27m@[27m8[27m9[27m.[27m1[27m6[27m9[27m.[27m1[27m5[27m6[27m.[27m4[27m5[27m [27mh[27mw[27m4[27mu[27ms[27me[27mr[27m@[27m1[27m0[27m.[27m2[27m0[27m.[27m0[27m.[27m7[27m [27ms[27mu[27md[27mo[27m [27ms[27my[27ms[27mt[27me[27mm[27mc[27mt[27ml[27m [27ms[27mt[27mo[27mp[27m [27mw[27me[27mb[10D[10D[8D[14D[14C[8C[10C[5C[10C[5C[3C[?2004l
+The authenticity of host '89.169.156.45 (89.169.156.45)' can't be established.
+ED25519 key fingerprint is: SHA256:d8YM7pOHtPHXETXFRCDPj+eh9X1hSbhHip643of8Xvs
+This key is not known by any other names.
+Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
+Warning: Permanently added '89.169.156.45' (ED25519) to the list of known hosts.
+The authenticity of host '10.20.0.7 (<no hostip for proxy command>)' can't be established.
+ED25519 key fingerprint is: SHA256:8R9l+Y3TH/V3hqMKsyfntYz03nG2niFznqsMjBrQYwU
+This key is not known by any other names.
+Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
+Warning: Permanently added '10.20.0.7' (ED25519) to the list of known hosts.
+[1m[7m%[27m[1m[0m                                                                                                                                                   [0m[27m[24m[Jme@mac hw_4 % [K[?2004hffor i in {1..5}; [7m do curl -s http://89.169.152.216/; echo; done[27m[46D[27m [27md[27mo[27m [27mc[27mu[27mr[27ml[27m [27m-[27ms[27m [27mh[27mt[27mt[27mp[27m:[27m/[27m/[27m8[27m9[27m.[27m1[27m6[27m9[27m.[27m1[27m5[27m2[27m.[27m2[27m1[27m6[27m/[27m;[27m [27me[27mc[27mh[27mo[27m;[27m [27md[27mo[27mn[27me[19D[9D[9C[3C[5C[3C[5C[19C[6C[4C[?2004l
+{"message": "Hello from vm-2", "hostname": "vm-2"}
+{"message": "Hello from vm-2", "hostname": "vm-2"}
+{"message": "Hello from vm-2", "hostname": "vm-2"}
+{"message": "Hello from vm-2", "hostname": "vm-2"}
+{"message": "Hello from vm-2", "hostname": "vm-2"}
+[1m[7m%[27m[1m[0m                                                                                                                                                   [0m[27m[24m[Jme@mac hw_4 % [K[?2004h[7mssh -J hw4user@89.169.156.45 hw4user@10.20.0.7 sudo systemctl start web[27m[71D[27ms[27ms[27mh[27m [27m-[27mJ[27m [27mh[27mw[27m4[27mu[27ms[27me[27mr[27m@[27m8[27m9[27m.[27m1[27m6[27m9[27m.[27m1[27m5[27m6[27m.[27m4[27m5[27m [27mh[27mw[27m4[27mu[27ms[27me[27mr[27m@[27m1[27m0[27m.[27m2[27m0[27m.[27m0[27m.[27m7[27m [27ms[27mu[27md[27mo[27m [27ms[27my[27ms[27mt[27me[27mm[27mc[27mt[27ml[27m [27ms[27mt[27ma[27mr[27mt[27m [27mw[27me[27mb[?2004l
+[1m[7m%[27m[1m[0m                                                                                                                                                   [0m[27m[24m[Jme@mac hw_4 % [K[?2004h[7myc compute instance list[27m[24D[27my[27mc[27m [27mc[27mo[27mm[27mp[27mu[27mt[27me[27m [27mi[27mn[27ms[27mt[27ma[27mn[27mc[27me[27m [27ml[27mi[27ms[27mt[?2004l
++----------------------+---------------+---------------+---------+---------------+-------------+
+|          ID          |     NAME      |    ZONE ID    | STATUS  |  EXTERNAL IP  | INTERNAL IP |
++----------------------+---------------+---------------+---------+---------------+-------------+
+| fhmkhsdhi2jshqkdaps6 | hw4-backend-2 | ru-central1-a | RUNNING |               | 10.20.0.26  |
+| fhmr9813m02rmsb1dq2t | hw4-backend-1 | ru-central1-a | RUNNING |               | 10.20.0.7   |
+| fhmva1r25pvd40cb0nd5 | hw4-vm        | ru-central1-a | RUNNING | 89.169.156.45 | 10.20.0.15  |
++----------------------+---------------+---------------+---------+---------------+-------------+
+
+[1m[7m%[27m[1m[0m                                                                                                                                                   [0m[27m[24m[Jme@mac hw_4 % [K[?2004h[7myc vpc security-group get hw4-sg-backend[27m[40D[27my[27mc[27m [27mv[27mp[27mc[27m [27ms[27me[27mc[27mu[27mr[27mi[27mt[27my[27m-[27mg[27mr[27mo[27mu[27mp[27m [27mg[27me[27mt[27m [27mh[27mw[27m4[27m-[27ms[27mg[27m-[27mb[27ma[27mc[27mk[27me[27mn[27md[?2004l
+id: enpb82l64brbe5v3k9lp
+folder_id: b1gdlvn1e5lb0u5hhnh9
+created_at: "2026-12-13T20:13:04Z"
+name: hw4-sg-backend
+network_id: enpjmvk8qkjd9edl3q0f
+status: ACTIVE
+rules:
+  - id: enpda64srlv1c0b257ni
+    direction: EGRESS
+    protocol_name: ANY
+    protocol_number: "-1"
+    cidr_blocks:
+      v4_cidr_blocks:
+        - 0.0.0.0/0
+  - id: enpseotg7rkhs3imvuot
+    direction: INGRESS
+    ports:
+      from_port: "22"
+      to_port: "22"
+    protocol_name: TCP
+    protocol_number: "6"
+    security_group_id: enpb62oqdairg7m5imn7
+  - id: enppbc3rmg19un6g0t78
+    direction: INGRESS
+    ports:
+      from_port: "8080"
+      to_port: "8080"
+    protocol_name: TCP
+    protocol_number: "6"
+    security_group_id: enpda86ppv6aoj64hqp8
+
+[1m[7m%[27m[1m[0m                                                                                                                                                   [0m[27m[24m[Jme@mac hw_4 % [K[?2004h[7mssh hw4user@89.169.156.45 curl -m 5 http://10.20.0.7:8080/[27m[58D[27ms[27ms[27mh[27m [27mh[27mw[27m4[27mu[27ms[27me[27mr[27m@[27m8[27m9[27m.[27m1[27m6[27m9[27m.[27m1[27m5[27m6[27m.[27m4[27m5[27m [27mc[27mu[27mr[27ml[27m [27m-[27mm[27m [27m5[27m [27mh[27mt[27mt[27mp[27m:[27m/[27m/[27m1[27m0[27m.[27m2[27m0[27m.[27m0[27m.[27m7[27m:[27m8[27m0[27m8[27m0[27m/[?2004l
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:03 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:04 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:05 --:--:--     0
+curl: (28) Connection timed out after 5002 milliseconds
+[1m[7m%[27m[1m[0m                                                                                                                                                   [0m[27m[24m[Jme@mac hw_4 % [K[?2004h[7mssh hw4user@89.169.156.45 curl -m 5 http://10.20.0.7:8080/[27m[58D[27ms[27ms[27mh[27m [27mh[27mw[27m4[27mu[27ms[27me[27mr[27m@[27m8[27m9[27m.[27m1[27m6[27m9[27m.[27m1[27m5[27m6[27m.[27m4[27m5[27m [27mc[27mu[27mr[27ml[27m [27m-[27mm[27m [27m5[27m [27mh[27mt[27mt[27mp[27m:[27m/[27m/[27m1[27m0[27m.[27m2[27m0[27m.[27m0[27m.[27m7[27m:[27m8[27m0[27m8[27m0[27m/[?2004l
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:03 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:04 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:05 --:--:--     0
+curl: (28) Connection timed out after 5002 milliseconds
+[1m[7m%[27m[1m[0m                                                                                                                                                   [0m[27m[24m[Jme@mac hw_4 % [K[?2004h[7myc vpc security-group list[27m[26D[27my[27mc[27m [27mv[27mp[27mc[27m [27ms[27me[27mc[27mu[27mr[27mi[27mt[27my[27m-[27mg[27mr[27mo[27mu[27mp[27m [27ml[27mi[27ms[27mt[?2004l
++----------------------+---------------------------------+--------------------------------+----------------------+
+|          ID          |              NAME               |          DESCRIPTION           |      NETWORK-ID      |
++----------------------+---------------------------------+--------------------------------+----------------------+
+| enp7d9sd130e58d8s3l4 | default-sg-enpjmvk8qkjd9edl3q0f | Default security group for     | enpjmvk8qkjd9edl3q0f |
+|                      |                                 | network                        |                      |
+| enpb62oqdairg7m5imn7 | hw4-sg-ssh                      |                                | enpjmvk8qkjd9edl3q0f |
+| enpb82l64brbe5v3k9lp | hw4-sg-backend                  |                                | enpjmvk8qkjd9edl3q0f |
+| enpda86ppv6aoj64hqp8 | hw4-sg-alb                      |                                | enpjmvk8qkjd9edl3q0f |
+| enpec9un4hgn1mjdjnar | default-sg-enp11r0ftbuccd3g0jdr | Default security group for     | enp11r0ftbuccd3g0jdr |
+|                      |                                 | network                        |                      |
++----------------------+---------------------------------+--------------------------------+----------------------+
+
+[1m[7m%[27m[1m[0m                                                                                                                                                   [0m[27m[24m[Jme@mac hw_4 % [K[?2004heexit[?2004l
